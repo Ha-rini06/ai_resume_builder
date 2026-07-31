@@ -1,0 +1,19 @@
+Junior Software Engineer
+Nexora Technologies, Pune, Maharashtra
+
+Nexora Technologies builds cloud-based workflow software for growing businesses. We are seeking a Junior Software Engineer to join our product engineering team.
+
+Responsibilities:
+- Build and maintain web application features using React, TypeScript, Python, and FastAPI.
+- Design REST APIs and work with PostgreSQL databases.
+- Write clean, tested code and participate in code reviews.
+- Collaborate with product designers and engineers in an Agile delivery process.
+- Help deploy containerized applications using Docker and cloud services.
+
+Requirements:
+- Bachelor's degree in Computer Science or related discipline, or graduation expected within 12 months.
+- Strong fundamentals in data structures, algorithms, object-oriented programming, and SQL.
+- Familiarity with Git, unit testing, REST APIs, React, Python, and PostgreSQL.
+- Clear written communication and curiosity about customer-focused product development.
+
+Nice to have: AWS exposure, CI/CD, MongoDB, and experience with GitHub Actions.

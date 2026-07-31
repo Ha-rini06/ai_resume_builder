@@ -1,0 +1,10 @@
+import { useState } from 'react';
+import ATSChecker from '../components/ATSChecker';
+import CoverLetterGenerator from '../components/CoverLetterGenerator';
+import DarkModeToggle from '../components/DarkModeToggle';
+import ResumeBuilder from '../components/ResumeBuilder';
+
+export default function Dashboard({ theme, toggleTheme }) {
+  const [resume, setResume] = useState(null); const [profile, setProfile] = useState(''); const [jobDescription, setJobDescription] = useState(''); const [plan, setPlan] = useState(null);
+  return <><header className="site-header"><div><span className="eyebrow">RESUME STUDIO</span><h1>Build a stronger case for your next role.</h1><p>Write once, tailor precisely, and leave with a one-page resume plus application-ready material.</p></div><DarkModeToggle theme={theme} onToggle={toggleTheme} /></header><main className="workspace"><div className="workflow-note"><span>01 Profile</span><i /><span>02 Target</span><i /><span>03 Evaluate</span><i /><span>04 Apply</span></div><section className="primary-workspace"><ResumeBuilder onGenerated={setResume} profile={profile} setProfile={setProfile} jobDescription={jobDescription} setJobDescription={setJobDescription} /></section>{resume && <section className="results-workspace"><div className="results-intro"><span className="eyebrow">NEXT STEPS</span><h2>Review your fit and prepare to apply.</h2></div><div className="results-grid"><div><ATSChecker resume={resume} jobDescription={jobDescription} onPlan={setPlan} />{plan && <details className="plan" open><summary>Improvement plan</summary><div className="plan-content"><h4>Skills to build</h4><div className="chips">{plan.missing_skills.map(item => <span className="chip" key={item}>{item}</span>)}</div><h4>Recommended certifications</h4><ul>{plan.certifications.map(item => <li key={item}>{item}</li>)}</ul><h4>Roadmap</h4><ol>{plan.roadmap.map(item => <li key={item}>{item}</li>)}</ol></div></details>}</div><CoverLetterGenerator resume={resume} jobDescription={jobDescription} /></div></section>}</main></>;
+}

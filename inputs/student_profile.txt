@@ -1,0 +1,24 @@
+Aarav Mehta
+Pune, Maharashtra | aarav.mehta@example.com | +91 98765 43210
+LinkedIn: linkedin.com/in/aaravmehta | GitHub: github.com/aaravmehta | Portfolio: aaravmehta.dev
+
+Final-year B.Tech Computer Science student at Pune Institute of Technology, graduating May 2027. CGPA: 8.6/10. Coursework includes data structures, algorithms, databases, operating systems, and software engineering.
+
+Skills: Python, Java, JavaScript, TypeScript, SQL, React, FastAPI, Node.js, Git, Docker, PostgreSQL, MongoDB, AWS basics, pytest.
+
+Software Engineering Intern, CloudNest Solutions, Pune | May 2026 - July 2026
+- Built FastAPI endpoints for a customer analytics platform used by 12 internal teams.
+- Reduced dashboard API response time by 32% by optimizing PostgreSQL queries and indexes.
+- Added pytest coverage for 40 critical service cases and GitHub Actions checks.
+
+Projects:
+Campus Connect | React, FastAPI, PostgreSQL | January 2026
+- Built a campus event platform with role-based access and email notifications.
+- Served 500 student sign-ups during the annual technical festival.
+- Deployed containerized services with Docker and Render.
+
+Expense Insight | Python, React, Chart.js | August 2025
+- Created a personal expense tracker with category analytics and CSV import.
+- Improved data-import reliability with validation for 2,000 sample records.
+
+Achievements: Solved 350 algorithm problems on LeetCode. AWS Certified Cloud Practitioner. Finalist in Pune Hackathon 2026.
